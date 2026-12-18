@@ -48,12 +48,11 @@ html {
 
 * {box-sizing: border-box;}
 
-body {min-height: 100dvh; display: flex; flex-direction: column; 
-  user-select: none; }
+body {min-height: 100dvh; display: flex; flex-direction: column; }
 
-main   {width: min(100% - 16px, 100ch); margin-inline: auto;}
-header {width: min(100% - 16px, 100ch); margin-inline: auto; padding-top: 48px; }
-footer {width: min(100% - 16px, 100ch); margin-inline: auto; padding: 24px 0; font-size: var(--font-size-note); font-weight: var(--font-weight-emph); color: var(--color-fg-light); text-align: center; }
+main   {width: min(100% - 72px, 100ch); margin-inline: auto;}
+header {width: min(100% - 72px, 100ch); margin-inline: auto; padding-top: 48px; }
+footer {width: min(100% - 72px, 100ch); margin-inline: auto; padding: 24px 0; font-size: var(--font-size-note); font-weight: var(--font-weight-emph); color: var(--color-fg-light); text-align: center; }
 
 nav {margin-top: 25px;}
 
@@ -74,9 +73,11 @@ sub {vertical-align: baseline; position: relative; top:  .4em; }
 
 .notes {font-size: var(--font-size-note); font-weight: var(--font-weight-emph); color: var(--color-fg-light);}
 
+.card-header, .nav-item {user-select: none; }
+
 /* profiles */
 .prof-name {font-size: var(--font-size-prof-name); font-weight: var(--font-weight-prof-name); letter-spacing: var(--letter-spacing-prof-name); text-align: center; color: var(--color-fg-dark);}
-.prof-affl {                                       font-weight: var(--font-weight-prof-affl);                                                  text-align: center; line-height: 1.5; }
+.prof-affl {font-size: var(--font-size-note);      font-weight: var(--font-weight-prof-affl);                                                  text-align: center; line-height: 1.5; }
 .prof-accs {font-size: var(--font-size-note);      font-weight: var(--font-weight-prof-accs); letter-spacing: var(--letter-spacing-prof-accs); text-align: center; line-height: 1.5; }
 .prof-mail {font-size: var(--font-size-note);      font-weight: var(--font-weight-prof-accs); letter-spacing: var(--letter-spacing-prof-accs); text-align: center; line-height: 1.5; }
 
@@ -88,11 +89,11 @@ sub {vertical-align: baseline; position: relative; top:  .4em; }
 /* research cards */
 .card {border-left: 3px solid var(--color-bg-dark); padding-left: 10px; margin: 0 0 10px 0; }
 .card-header:hover {cursor: pointer; color: var(--color-link-hover); }
-.card-main      {opacity: 0; transition: max-height 0.2s ease 0.2s, opacity 0.2s ease; overflow: hidden; max-height: 0;}
+.card-main         {opacity: 0; transition: max-height 0.2s ease 0.2s, opacity 0.2s ease; overflow: hidden; max-height: 0;}
 .card-main.open {opacity: 1; transition: max-height 0.2s ease, opacity 0.2s ease 0.2s; }
-.card-main-item {color: var(--color-fg-light); padding-left: 20px; }
-.card-main-app      {color: var(--color-fg-light);  padding-left: 20px; font-style: italic; }
-.card-main-app-item {color: var(--color-fg-light); padding-left: 40px; }
+.card-main-item     {color: var(--color-fg-light); padding-left: 20px; }
+.card-main-app      {color: var(--color-fg-light); padding-left: 20px; font-size: var(--font-size-note); font-style: italic; font-weight: bold;}
+.card-main-app-item {color: var(--color-fg-light); padding-left: 40px; font-size: var(--font-size-note); }
 
 /* research news */
 ul.news-list {margin-top: 10px; overflow-y: scroll; max-height: 100px;}
@@ -105,7 +106,7 @@ li.pubs-pubitem    {margin: 10px 0; line-height: 1.4; }
 .pubs-pubitem      {color: var(--color-fg-light);   user-select: text;}
 .pubs-szlname      {color: var(--color-fg-dark);    font-weight: var(--font-weight-emph); text-decoration: underline;}
 .pubs-journal      {color: var(--color-link-hover); font-weight: var(--font-weight-emph); font-style: italic;}
-a.pubs-title        {color: var(--color-fg-dark);   font-weight: var(--font-weight); display: inline; }
+a.pubs-title       {color: var(--color-fg-dark);    font-weight: var(--font-weight); display: inline; }
 a.pubs-title       {color: var(--color-link);       font-weight: var(--font-weight); display: inline; }
 a.pubs-title:hover {color: var(--color-link-hover); font-weight: var(--font-weight); display: inline; }
 .pubs-note         {color: var(--color-fg-light);   font-weight: var(--font-weight-emph); font-size: var(--font-size-note); user-select: none; }
